@@ -20,7 +20,7 @@ DNA SuperKit Builder (merge and repair raw kits across companies and builds), Ch
 
 ## How I work
 
-I direct development rather than hand-writing code: I scope the problem, write the specification, set the acceptance gates, and verify every change against the real data and the live deployment before it ships. More than 150 pull requests opened in Genotype Scout alone, each one checked against its brief before merge. The standard is simple. If I cannot show the receipt, it is not done.
+I direct development rather than hand-writing code: I scope the problem, write the specification, and hold every change to one standard. If I cannot show the receipt, it is not done.
 
 My background is operations: retail management running remodels with teams of 50-plus, automotive sales, and licensed insurance work across all 50 states. I am now building toward project management roles, where that operations history and this product work meet.
 
